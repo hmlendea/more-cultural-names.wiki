@@ -33,6 +33,8 @@ This entry represents a toponym (settlement, region, etc), a title (knightly ord
   </LocationEntity>
 ```
 
+**Note:** Since the location `exemplaria` in the example above does not have a Romanian name defined explicitly, one will be searched for within the fallback locations. So if there is a Romanian name in `fallback_primary`, it will be used also for `exemplaria`, and if not, the one from `fallback_secondary` if it exists, and so on.
+
 # Fields
 
  - Id
