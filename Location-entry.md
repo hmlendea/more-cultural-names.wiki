@@ -2,6 +2,28 @@
 
 This entry represents a toponym (settlement, region, etc), a title (knightly order, religious orders, etc) or an administrative unit (kingdom, country, etc).
 
+# Example
+```xml
+  <LocationEntity>
+    <Id>example</Id>
+    <GeoNamesId>[Optional: Location ID in GeoNames database]</GeoNamesId>
+    <WikidataId>[Optional: Page ID on Wikidata website]</WikidataId>
+    <GameIds>
+      <GameId game="CK2">b_example</GameId> <!-- [Optional: In-game default name] -->
+      <GameId game="HOI4" type="City" parent="7">0000</GameId> <!-- [Optional: In-game default name] -->
+    </GameIds>
+    <FallbackLocations>
+      <!-- The names from these locations will also be used here if other ones are not defined here already -->
+      <LocationId>other_example1</LocationId>
+      <LocationId>other_example2</LocationId>
+    </FallbackLocations>
+    <Names>
+      <Name language="Romanian_Before1945">Romanian name for e.g. HOI4</Name>
+      <Name language="Romanian_Old">Romanian name for e.g. Crusader Kings</Name>
+    </Names>
+  </LocationEntity>
+```
+
 # Fields
 
  - Id
@@ -40,25 +62,3 @@ The purpose of this field is to make it quick and easy to find that location on 
 It is an optional field that holds a list of IDs of other location entries whose names will be used for the current one for the languages that do not have one already explicitly defined.
 
 Example: If the `ardeal` location does not have an english name, it can fallback to `transylvania` and use the english name from there instead. However, if both have a romanian name, then the one from `ardeal` (being the main title in this context) will be used.
-
-# Example
-```xml
-  <LocationEntity>
-    <Id>example</Id>
-    <GeoNamesId>[Optional: Location ID in GeoNames database]</GeoNamesId>
-    <WikidataId>[Optional: Page ID on Wikidata website]</WikidataId>
-    <GameIds>
-      <GameId game="CK2">b_example</GameId> <!-- [Optional: In-game default name] -->
-      <GameId game="HOI4" type="City" parent="7">0000</GameId> <!-- [Optional: In-game default name] -->
-    </GameIds>
-    <FallbackLocations>
-      <!-- The names from these locations will also be used here if other ones are not defined here already -->
-      <LocationId>other_example1</LocationId>
-      <LocationId>other_example2</LocationId>
-    </FallbackLocations>
-    <Names>
-      <Name language="Romanian_Before1945">Romanian name for e.g. HOI4</Name>
-      <Name language="Romanian_Old">Romanian name for e.g. Crusader Kings</Name>
-    </Names>
-  </LocationEntity>
-```
