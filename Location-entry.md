@@ -55,7 +55,7 @@ It is a unique identifier for a location
 
 **Example**:
 ```xml
-    <Id>visegrad_hungary</Id> <!-- The "_hungary" part distinguishes it from other cities with the same name -->
+<Id>visegrad_hungary</Id> <!-- The "_hungary" part distinguishes it from other cities with the same name -->
 ```
 
 ## GeoNamesId
@@ -67,7 +67,7 @@ The purpose of this field is to make it quick and easy to find that location in 
 
 **Example**:
 ```xml
-    <GeoNamesId>2803448</GeoNamesId> <!-- the GeoNames location ID for Aalst -->
+<GeoNamesId>2803448</GeoNamesId> <!-- the GeoNames location ID for Aalst -->
 ```
 
 ## WikidataId
@@ -80,7 +80,7 @@ The purpose of this field is to make it quick and easy to find that location on 
 
 **Example**:
 ```xml
-    <WikidataId>Q159818</WikidataId> <!-- the page for Travnik on Wikidata -->
+<WikidataId>Q159818</WikidataId> <!-- the page for Travnik on Wikidata -->
 ```
 
 ## FallbackIds
@@ -91,10 +91,10 @@ Example: If the `ardeal` location does not have an english name, it can fallback
 
 **Example**:
 ```xml
-    <FallbackLocations>
-      <LocationId>muntenia</LocationId> <!-- primary -->
-      <LocationId>wallachia</LocationId> <!-- secondary -->
-    </FallbackLocations>
+<FallbackLocations>
+  <LocationId>muntenia</LocationId> <!-- primary -->
+  <LocationId>wallachia</LocationId> <!-- secondary -->
+</FallbackLocations>
 ```
 
 ## Names
