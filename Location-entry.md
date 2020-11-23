@@ -14,7 +14,7 @@ This entry represents a toponym (settlement, region, etc), a title (knightly ord
       <GameId game="CK2">b_exemplaria</GameId>
       <GameId game="CK2HIP">b_exemplaria</GameId>
       <GameId game="CK3">b_exemplaria</GameId>
-      <GameId game="CK2">c_exemplaria</GameId>
+      <GameId game="CK3">c_exemplaria</GameId>
     </GameIds>
 
     <!-- The list of fallback locations to take names from
