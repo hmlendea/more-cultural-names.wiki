@@ -35,6 +35,12 @@ Wikidata contains (among other things) alternative names in many languages for m
 
 The purpose of this field is to make it quick and easy to find that location on the website.
 
+## FallbackIds
+
+It is an optional field that holds a list of IDs of other location entries whose names will be used for the current one for the languages that do not have one already explicitly defined.
+
+Example: If the `ardeal` location does not have an english name, it can fallback to `transylvania` and use the english name from there instead. However, if both have a romanian name, then the one from `ardeal` (being the main title in this context) will be used.
+
 # Example
 ```xml
   <LocationEntity>
