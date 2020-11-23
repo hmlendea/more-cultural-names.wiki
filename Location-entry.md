@@ -55,7 +55,7 @@ It is a unique identifier for a location
 
 **Example**:
 ```xml
-<Id>visegrad_hungary</Id> <!-- The "_hungary" part distinguishes it from other cities with the same name -->
+<Id>visegrad_hungary</Id> <!-- "_hungary" to distinguish it from the one in Serbia -->
 ```
 
 ## GeoNamesId
