@@ -40,7 +40,7 @@ This entry represents a toponym (settlement, region, etc), a title (knightly ord
  - Id
  - GeoNamesId _(Optional)_
  - WikidataId _(Optional)_
- - FallbackLocations
+ - FallbackLocations _(Optional)_
  - Names
 
 ## Id
