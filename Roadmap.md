@@ -12,7 +12,7 @@ Many russian names have been reported to be incorrect due to the transliteration
 
 As a result, all russian names will need to be reviewed and replaced where necessary.
 
-## Review all language fallback rules
+### Review all language fallback rules
 
 Add more language fallbacks where it makes sense
 Remove language fallbacks where it doesn't make sense
