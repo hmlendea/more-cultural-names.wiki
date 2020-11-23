@@ -48,3 +48,10 @@ Some names are defined as medieval when in fact they are modern, or vice versa.
 This is not a problem currently since all the supported games use old names anyway (excepting HOI4 which is WIP and will have problems when finished, if we don't solve this issue)
 
 E.g. many modern german names are defined as German_Middle_High, which is wrong
+
+## Improve language fallbacks
+
+Add more language fallbacks where it makes sense
+Remove language fallbacks where it doesn't make sense
+
+Suggestions are welcome and very much appreciated
