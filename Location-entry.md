@@ -5,21 +5,30 @@ This entry represents a toponym (settlement, region, etc), a title (knightly ord
 # Example
 ```xml
   <LocationEntity>
-    <Id>example</Id>
-    <GeoNamesId>[Optional: Location ID in GeoNames database]</GeoNamesId>
-    <WikidataId>[Optional: Page ID on Wikidata website]</WikidataId>
-    <GameIds>
-      <GameId game="CK2">b_example</GameId> <!-- [Optional: In-game default name] -->
-      <GameId game="HOI4" type="City" parent="7">0000</GameId> <!-- [Optional: In-game default name] -->
+    <!-- The unique identifier of the location entity -->
+    <Id>exemplaria</Id> 
+
+    <!-- List of game IDs of titles that will use the names of this location.
+         Please keep it sorted first by game (alphabetically) and then by tier -->
+    <GameIds> 
+      <GameId game="CK2">b_exemplaria</GameId>
+      <GameId game="CK2HIP">b_exemplaria</GameId>
+      <GameId game="CK3">b_exemplaria</GameId>
+      <GameId game="CK2">c_exemplaria</GameId>
     </GameIds>
+
+    <!-- The list of fallback locations to take names from
+         The order in which the IDs are put here is the order of priority (highest first) -->
     <FallbackLocations>
-      <!-- The names from these locations will also be used here if other ones are not defined here already -->
-      <LocationId>other_example1</LocationId>
-      <LocationId>other_example2</LocationId>
+      <LocationId>fallback_primary</LocationId>
+      <LocationId>fallback_secondary</LocationId>
     </FallbackLocations>
+
+    <!-- Explicit names for this location, one line per language variant -->
     <Names>
-      <Name language="Romanian_Before1945">Romanian name for e.g. HOI4</Name>
-      <Name language="Romanian_Old">Romanian name for e.g. Crusader Kings</Name>
+      <Name language="Latin">Nomen</Name>
+      <Name language="English_Old">Name in old english</Name>
+      <Name language="English">Name in modern english</Name>
     </Names>
   </LocationEntity>
 ```
