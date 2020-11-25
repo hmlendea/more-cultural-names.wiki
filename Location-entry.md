@@ -84,6 +84,8 @@ The purpose of this field is to make it quick and easy to find that location on 
 <WikidataId>Q159818</WikidataId> <!-- the page for Travnik on Wikidata -->
 ```
 
+## GameIds
+
 ## FallbackIds
 
 It is an optional field that holds a list of IDs of other location entries whose names will be used for the current one for the languages that do not have one already explicitly defined.
