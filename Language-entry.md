@@ -35,3 +35,15 @@ The language entry represents a variant of a language for a given period of time
  - Code _(Optional)_
  - GameIds
  - FallbackLanguages _(Optional)_
+
+## Id
+
+It is a unique identifier for a location
+
+**Conventions**:
+ - Each word should start with an uppercase letter
+ - The parts of the name should be ordered from most to least descriptive (e.g. English_Old, not Old_English)
+ - The parts of the name should be separated by underscore 
+ - Should not contain any spaces
+ - When refering to a very specific period of time, use the suffixes: _BeforeXXX (for years) or _BeforeXXCentury (for centuries)
+ - The _After* suffixes should not be used. Use _Before* instead
