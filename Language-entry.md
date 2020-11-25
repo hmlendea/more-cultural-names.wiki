@@ -38,12 +38,14 @@ The language entry represents a variant of a language for a given period of time
 
 ## Id
 
-It is a unique identifier for a location
+It is a unique identifier for a language variant
 
 **Conventions**:
  - Each word should start with an uppercase letter
- - The parts of the name should be ordered from most to least descriptive (e.g. English_Old, not Old_English)
- - The parts of the name should be separated by underscore 
+ - The parts of the name should be ordered from most to least descriptive (e.g. `German_Middle_High` instead of `Middle_High_German`)
+ - The parts of the name should be separated by underscore (e.g. `English_Old` instead of `English Old`)
  - Should not contain any spaces
- - When refering to a very specific period of time, use the suffixes: _BeforeXXX (for years) or _BeforeXXCentury (for centuries)
+ - When referring to a very specific period of time, use the suffixes: `_BeforeXXX` (for years) and `_BeforeXXCentury` (for centuries)
+ - When referring to more vague periods of time, like eras, use suffixes such as: `_Medieval`, `_Ancient`, etc
+ - When there is an official name for a language for a period of time, use the parts of that name instead of suffixes such as `_BeforeXXX` or `_Medieval` (e.g. `English_Middle` instead of `English_Medieval`)
  - The _After* suffixes should not be used. Use _Before* instead
