@@ -1,5 +1,7 @@
 Suppose you want to add a new localisation for the `norman` culture for the Oxford barony.
 
+_Note: This guide also applies to Crusader Kings 2. Just use `CK2`/`CK2HIP`/`CK2EK` instead of `CK3` for the `GameId`_
+
 # First things first
  - Find the title ID for that title
    - Look into CK3's original `landed_titles.txt` and search for it
