@@ -1,6 +1,12 @@
-Suppose you want to add a new localisation for the `norman` culture for the Oxford barony.
+Suppose you want to add a new localisation for the `norman` culture for the Oxford barony in Crusader Kings 3.
 
-_Note: This guide also applies to Crusader Kings 2. Just use `CK2`/`CK2HIP`/`CK2EK` instead of `CK3` for the `GameId`_
+This guide applies to all supported Crusader Kings games, the only difference being the game ID:
+ - Crusader Kings 2 (vanilla): `CK2`
+ - Crusader Kings 2 (Historical Immersion Project): `CK2HIP`
+ - Crusader Kings 2 (Elder Kings): `CK2EK`
+ - Crusader Kings 3 (vanilla): `CK3`
+
+So, for example, if you want to add the same localisation but for CK2 HIP, you would use `CK2HIP` in all `GameId` lines in this guide, instead of `CK3`
 
 # First things first
  - Find the title ID for that title
