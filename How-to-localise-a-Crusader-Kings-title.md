@@ -68,3 +68,7 @@ The resulting location:
     </Names>
   </LocationEntity>
 ```
+
+# Other information
+
+ - Do not worry about which characters in a name are supported by CK3's font. Just write all the original characters, and the building tool will replace all the unsupported ones with their closest equivalents.
