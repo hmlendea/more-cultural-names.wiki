@@ -26,9 +26,9 @@ This entry represents a toponym (settlement, region, etc), a title (knightly ord
 
     <!-- Explicit names for this location, one line per language variant -->
     <Names>
-      <Name language="Latin" value="Nomen" />
+      <Name language="Latin" value="Nomen" comment="It's in latin!" />
       <Name language="English_Old" value="Name in old english" />
-      <Name language="English" value="Name in modern english" />
+      <Name language="English" value="Name in modern english" adjective="Nameian" />
     </Names>
   </LocationEntity>
 ```
@@ -104,9 +104,16 @@ Example: If the `ardeal` location does not have an english name, it can fallback
 
 It is a field that holds a list of name definitions.
 
-Each name must have the `language` attribute, and the value is the name itself.
+Each name must have at least the `language` and `value` attributes.
 
-**Example**:
+Optionally, the `adjective` and the `comment` attributes can also be included.
+
+**Example 1**:
 ```xml
 <Name language="Catalan" value="Gran Valàquia" />
+```
+
+**Example 2**:
+```xml
+<Name language="Romanian" value="București" adjective="Bucureștean" comment="The capital city" />
 ```
