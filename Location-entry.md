@@ -26,9 +26,9 @@ This entry represents a toponym (settlement, region, etc), a title (knightly ord
 
     <!-- Explicit names for this location, one line per language variant -->
     <Names>
-      <Name language="Latin">Nomen</Name>
-      <Name language="English_Old">Name in old english</Name>
-      <Name language="English">Name in modern english</Name>
+      <Name language="Latin" value="Nomen" />
+      <Name language="English_Old" value="Name in old english" />
+      <Name language="English" value="Name in modern english" />
     </Names>
   </LocationEntity>
 ```
@@ -108,5 +108,5 @@ Each name must have the `language` attribute, and the value is the name itself.
 
 **Example**:
 ```xml
-<Name language="Catalan">Gran Valàquia</Name>
+<Name language="Catalan" value="Gran Valàquia" />
 ```
