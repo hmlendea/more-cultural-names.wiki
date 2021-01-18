@@ -23,8 +23,8 @@ So, for example, if you want to add the same localisation but for CK2 HIP, you w
 
  - Go to the location in `locations.xml` (ID: oxford)
  - Inside of the `<Names>` list add a new line for this localisation
-   - The format of the line: `<Name language="[THE_LANGUAGE_ID]">[THE_NAME_FOR_THAT_LANGUAGE]</Name>`
-   - The resulting line: `<Name language="Norman">Oxford norman name example</Name>`
+   - The format of the line: `<Name language="[THE_LANGUAGE_ID]" value="[THE_NAME_FOR_THAT_LANGUAGE]" />`
+   - The resulting line: `<Name language="Norman" value="Oxford norman name example" />`
    - Try to keep the names list sorted alphabetically by language ID, to keep it more readable
 
 # In case the location entity exists, but the title is not defined for it
@@ -52,7 +52,7 @@ The format of the location:
       <GameId game="[THE_GAME]">[THE_TITLE_ID]</GameId> <!-- [THE_DEFAULT_DISPLAY_NAME_INGAME] -->
     </GameIds>
     <Names>
-      <Name language="[THE_LANGUAGE_ID]">[THE_NAME_FOR_THAT_LANGUAGE]</Name>
+      <Name language="[THE_LANGUAGE_ID]" value="[THE_NAME_FOR_THAT_LANGUAGE]">
     </Names>
   </LocationEntity>
 ```
@@ -64,7 +64,7 @@ The resulting location:
       <GameId game="CK3">b_oxford</GameId> <!-- Oxford -->
     </GameIds>
     <Names>
-      <Name language="Norman">Oxford norman name example</Name>
+      <Name language="Norman" value="Oxford norman name example">
     </Names>
   </LocationEntity>
 ```
