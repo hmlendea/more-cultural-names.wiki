@@ -115,5 +115,5 @@ Optionally, the `adjective` and the `comment` attributes can also be included.
 
 **Example 2**:
 ```xml
-<Name language="Romanian" value="Muntenia" adjective="Muntean" comment="Wallachia in romanian" />
+<Name language="Romanian" value="Muntenia" adjective="Muntenesc" comment="Wallachia in romanian" />
 ```
