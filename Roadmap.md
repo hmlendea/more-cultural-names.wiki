@@ -12,6 +12,14 @@ Many russian names have been reported to be incorrect due to the transliteration
 
 As a result, all russian names will need to be reviewed and replaced where necessary.
 
+### Remove excess serbian and croatian language/variants
+
+Most have been removed. However, there are still a few left.
+
+The goal is to, if possible, remove Serbial_Medieval and Croatian_Medieval alltogether, and only leave SerboCroatian_Medieval (or preferably just use Slavonic_Church_Old).
+
+If possible it'd be good to also remove Serbian and Croatian and only leave SerboCroatian. If that is not possible however, their use should be kept at a minumum (e.g. only when they differ).
+
 ### Review all language fallback rules
 
 Add more language fallbacks where it makes sense
