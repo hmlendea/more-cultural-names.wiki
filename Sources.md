@@ -1,5 +1,3 @@
-# Sources
-
 The following is a list of sources that were used in the making of this mod:
 
 ## Toponyms
