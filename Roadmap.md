@@ -24,7 +24,7 @@ If possible it'd be good to also remove Serbian and Croatian and only leave Serb
 
 The Czech and the Slovak languages only started to show noticeable differences after the medieval period.
 
-So, since the medieval names should be the same for those languages, it is redundant to have them duplicated for both versions. In this mod, we should replace them with a new variant: `Czechoslovak(ian)_Medieval`
+So, since the medieval names should be the same for those languages, it is redundant to have them duplicated for both versions. In this mod, we should replace them with a new common language variant: `Czechoslovak(ian)_Medieval`
 
 ### Review all language fallback rules
 
