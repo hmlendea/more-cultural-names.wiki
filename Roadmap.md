@@ -4,7 +4,13 @@ The following are some tasks that will need to be performed next in this project
 
 The order in which they are listed is irrelevant.
 
-## Planned changes (to be started)
+## Ongoing changes
+
+### Add missing diacritics
+
+Many names, especially most of the greek and arabian ones, lack diacritics.
+
+They need to be added.
 
 ### Fix russian names
 
@@ -12,28 +18,14 @@ Many russian names have been reported to be incorrect due to the transliteration
 
 As a result, all russian names will need to be reviewed and replaced where necessary.
 
-### Remove excess serbian and croatian language/variants
+### Add the name variants from Wikidata
 
-Most have been removed. However, there are still a few left.
+A considerable chunk of the covered locations have already got the "Wikidata treatment", however this process needs to continue, and it will take a while until it is complete.
 
-The goal is to, if possible, remove Serbial_Medieval and Croatian_Medieval alltogether, and only leave SerboCroatian_Medieval (or preferably just use Slavonic_Church_Old).
+Wikidata holds a huge amount of alternative place names. A script to extract those (for any given location) has already been developed.
 
-If possible it'd be good to also remove Serbian and Croatian and only leave SerboCroatian. If that is not possible however, their use should be kept at a minumum (e.g. only when they differ).
-
-### Merge the medieval versions of Czech and Slovak
-
-The Czech and the Slovak languages only started to show noticeable differences after the medieval period.
-
-So, since the medieval names should be the same for those languages, it is redundant to have them duplicated for both versions. In this mod, we should replace them with a new common language variant: `Czechoslovak(ian)_Medieval`
-
-### Review all language fallback rules
-
-Add more language fallbacks where it makes sense
-Remove language fallbacks where it doesn't make sense
-
-Suggestions are welcome and very much appreciated
-
-## Ongoing changes
+Note 1: Almost all of the names on Wikidata are modern variants.
+Note 2: They still need to be reviewed and not just added blindly.
 
 ### Rename location IDs
 
@@ -73,3 +65,28 @@ Some names are defined as medieval when in fact they are modern, or vice versa.
 This is not a problem currently since all the supported games use old names anyway (excepting HOI4 which is WIP and will have problems when finished, if we don't solve this issue)
 
 E.g. many modern german names are defined as German_Middle_High, which is wrong
+
+### Remove excess serbian and croatian language/variants
+
+Most have been removed. However, there are still a few left.
+
+The goal is to, if possible, remove Serbial_Medieval and Croatian_Medieval alltogether, and only leave SerboCroatian_Medieval (or preferably just use Slavonic_Church_Old).
+
+If possible it'd be good to also remove Serbian and Croatian and only leave SerboCroatian. If that is not possible however, their use should be kept at a minumum (e.g. only when they differ).
+
+
+## Planned changes (to be started)
+
+### Merge the medieval versions of Czech and Slovak
+
+The Czech and the Slovak languages only started to show noticeable differences after the medieval period.
+
+So, since the medieval names should be the same for those languages, it is redundant to have them duplicated for both versions. In this mod, we should replace them with a new common language variant: `Czechoslovak(ian)_Medieval`
+
+### Review all language fallback rules
+
+Add more language fallbacks where it makes sense
+Remove language fallbacks where it doesn't make sense
+
+Suggestions are welcome and very much appreciated
+
