@@ -24,8 +24,8 @@ A considerable chunk of the covered locations have already got the "Wikidata tre
 
 Wikidata holds a huge amount of alternative place names. A script to extract those (for any given location) has already been developed.
 
-Note 1: Almost all of the names on Wikidata are modern variants.
-Note 2: They still need to be reviewed and not just added blindly.
+ - Note 1: Almost all of the names on Wikidata are modern variants.
+ - Note 2: They still need to be reviewed and not just added blindly.
 
 ### Rename location IDs
 
