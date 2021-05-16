@@ -20,6 +20,12 @@ The goal is to, if possible, remove Serbial_Medieval and Croatian_Medieval allto
 
 If possible it'd be good to also remove Serbian and Croatian and only leave SerboCroatian. If that is not possible however, their use should be kept at a minumum (e.g. only when they differ).
 
+### Merge the medieval versions of Czech and Slovak
+
+The Czech and the Slovak languages only started to show noticeable differences after the medieval period.
+
+Their medieval versions in this mod should be replaced by a new variant: `Czechoslovak(ian)_Medieval`
+
 ### Review all language fallback rules
 
 Add more language fallbacks where it makes sense
