@@ -6,6 +6,10 @@ The order in which they are listed is irrelevant.
 
 ## Ongoing changes
 
+### Support for CK3 More Bookmarks+
+
+The work is in progress on this branch: (ck3mbp) https://github.com/hmlendea/more-cultural-names/tree/ck3mbp
+
 ### Add missing diacritics
 
 Many names, especially most of the greek and arabian ones, lack diacritics.
